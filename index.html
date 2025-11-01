@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onething - Leading Global UI UX Design Agency</title>
+    <meta name="description" content="Helping brands and startups drive value through creatively functional design">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Onething</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#industries" class="nav-link">Industries</a>
+                
+                <div class="nav-dropdown">
+                    <button class="nav-link dropdown-toggle">
+                        Services <svg class="dropdown-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="dropdown-content">
+                        <div class="dropdown-section">
+                            <h4>CX Strategy</h4>
+                            <a href="#">CX Audits</a>
+                            <a href="#">Journey Mapping</a>
+                            <a href="#">Omnichannel Experience Design</a>
+                            <a href="#">Service Design</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <h4>Websites</h4>
+                            <a href="#">Content & SEO Strategy</a>
+                            <a href="#">Webflow Development</a>
+                            <a href="#">Wordpress Development</a>
+                            <a href="#">CMS Implementation</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <h4>Digital Products</h4>
+                            <a href="#">Consumer & Enterprise UX</a>
+                            <a href="#">User Research & Usability Testing</a>
+                            <a href="#">UI UX Consulting</a>
+                            <a href="#">UI/UX Design</a>
+                            <a href="#">Motion Design</a>
+                            <a href="#">Design Systems</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <h4>Content</h4>
+                            <a href="#">Copy & UX Writing</a>
+                            <a href="#">2D & 3D Animations</a>
+                            <a href="#">CGI Videos</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <h4>Development</h4>
+                            <a href="#">Technology Consulting</a>
+                            <a href="#">Architecture Planning</a>
+                            <a href="#">Mobile App Development</a>
+                            <a href="#">Frontend Development</a>
+                            <a href="#">Backend Development & API Integration</a>
+                            <a href="#">Emerging Tech (AI, AR/VR, Wearables, Web3)</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <h4>Branding</h4>
+                            <a href="#">Brand Strategy</a>
+                            <a href="#">Brand Architecture</a>
+                            <a href="#">Visual Identity</a>
+                            <a href="#">Brand Guidelines</a>
+                            <a href="#">Packaging Design</a>
+                            <a href="#">D2C Branding</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="#careers" class="nav-link">Careers</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#podcast" class="nav-link">Podcast</a>
+                <a href="#blogs" class="nav-link">Blogs</a>
+            </div>
+
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-video-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-heading">
+                        BEYOND<br>
+                        <span class="text-accent">UI UX DESIGN</span><br>
+                        AGENCY
+                    </h1>
+                    <p class="hero-description">
+                        Helping brands and startups drive value through creatively functional design
+                    </p>
+                </div>
+                
+                <div class="hero-form">
+                    <h3 class="form-title">Talk TO OUR DESIGN STRATEGY TEAM!!</h3>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="fullName" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Phone No." required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="projectDetails" placeholder="Project Details" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            Submit
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="intro-section">
+        <div class="container">
+            <div class="intro-content">
+                <div class="intro-text">
+                    <h2 class="section-heading">You've USED IT, You just DON'T KNOW IT</h2>
+                    <p class="intro-description">
+                        From a child's first smartwatch, to high-precision defence systems, 
+                        we're a UI/UX design company focused on the next digital era.
+                    </p>
+                </div>
+                <div class="intro-images">
+                    <div class="device-mockup">
+                        <div class="mockup-screen"></div>
+                    </div>
+                    <div class="device-mockup">
+                        <div class="mockup-screen"></div>
+                    </div>
+                    <div class="device-mockup">
+                        <div class="mockup-screen"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse by Industry -->
+    <section class="industries-section">
+        <div class="container">
+            <h2 class="section-heading">Browse by industry</h2>
+            <div class="industry-grid">
+                <div class="industry-links">
+                    <a href="#" class="industry-link">AI & Web 3.0</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="industry-link">D2C</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="industry-link">Telecom</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="industry-link">Media</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="industry-link">Gaming</a>
+                </div>
+                <div class="industry-links">
+                    <a href="#" class="industry-link">BFSI</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="industry-link">RETAIL</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="industry-link">CONSUMER ELECTRONICS</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="industry-link">ENTERPRISE</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="industry-link">EDUCATION</a>
+                </div>
+                <a href="#" class="view-all-link">View all</a>
+            </div>
+
+            <!-- Project Showcase -->
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image project-placeholder-1"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-logo placeholder-logo"></div>
+                        <h3 class="project-title">Social gaming platform for one of the largest gaming communities</h3>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image project-placeholder-2"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-logo placeholder-logo"></div>
+                        <h3 class="project-title">Designing a Digital Companion App for the World's Most Passionate Motorcycle Community</h3>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image project-placeholder-3"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-logo placeholder-logo"></div>
+                        <h3 class="project-title">Gamified D2C App experience for Coca Cola</h3>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image project-placeholder-4"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-logo placeholder-logo"></div>
+                        <h3 class="project-title">Brand and Website design for new age B-school</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse by Category -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-heading">Browse by CATEGORY</h2>
+            <div class="category-grid">
+                <div class="category-links">
+                    <a href="#" class="category-link">Enterprise UX</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="category-link">Websites</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="category-link">Consumer UX</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="category-link">Branding</a>
+                </div>
+                <div class="category-links">
+                    <a href="#" class="category-link">BFSI</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="category-link">RETAIL</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="category-link">GAMING</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="category-link">CONSUMER ELECTRONICS</a>
+                </div>
+                <a href="#" class="view-all-link">View all Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Expertise -->
+    <section class="expertise-section">
+        <div class="container">
+            <h2 class="section-heading">Designed With Industry expertise</h2>
+            <div class="expertise-grid">
+                <a href="#" class="expertise-card">
+                    <h3>Automotive & Mobility</h3>
+                </a>
+                <a href="#" class="expertise-card">
+                    <h3>BFSI</h3>
+                </a>
+                <a href="#" class="expertise-card">
+                    <h3>Retail & E-commerce</h3>
+                </a>
+                <a href="#" class="expertise-card">
+                    <h3>Consumer Electronics</h3>
+                </a>
+                <a href="#" class="expertise-card">
+                    <h3>Media</h3>
+                </a>
+                <a href="#" class="expertise-card">
+                    <h3>Gaming</h3>
+                </a>
+                <a href="#" class="expertise-card">
+                    <h3>Education</h3>
+                </a>
+            </div>
+            <a href="#" class="view-all-link">View all Industries</a>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-heading">Our Story, By Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon"></div>
+                    <h3 class="stat-number" data-count="80">0</h3>
+                    <p class="stat-label">Team</p>
+                    <div class="stat-line"></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"></div>
+                    <h3 class="stat-number" data-count="230">0</h3>
+                    <p class="stat-label">Projects</p>
+                    <div class="stat-line"></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"></div>
+                    <h3 class="stat-number" data-count="9">0</h3>
+                    <p class="stat-label">Years</p>
+                    <div class="stat-line"></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"></div>
+                    <h3 class="stat-number" data-count="25">0</h3>
+                    <p class="stat-label">Industries</p>
+                    <div class="stat-line"></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"></div>
+                    <h3 class="stat-number" data-count="10">0</h3>
+                    <p class="stat-label">Awards</p>
+                    <div class="stat-line"></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"></div>
+                    <h3 class="stat-number" data-count="32628">0</h3>
+                    <p class="stat-label">Coffees Consumed</p>
+                    <div class="stat-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos -->
+    <section class="clients-section">
+        <div class="container">
+            <div class="clients-grid">
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+                <div class="client-logo"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <h2 class="section-heading">We make BranD, Product, and Tech Intersect</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3 class="service-title">Digital Products & Websites</h3>
+                    <p class="service-description">
+                        User Experience of your product is the only key differentiator that cannot be replicated. 
+                        Our UX UI Design Process is curated to create performance led experiences.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3 class="service-title">Branding</h3>
+                    <p class="service-description">
+                        We build new age digital first brands that makes you stand out by invoking 
+                        purpose and emotional narratives.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3 class="service-title">Research & Strategy</h3>
+                    <p class="service-description">
+                        Data and Insights are backbone of building successful products. We ensure laying 
+                        a perspective that balances business objectives and customer expectations.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3 class="service-title">Immersive Experiences</h3>
+                    <p class="service-description">
+                        With the advent of spatial computing and XR devices, users will experience products in 3D. 
+                        We are building frameworks to help brands get there.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3 class="service-title">Content</h3>
+                    <p class="service-description">
+                        Distinctive Content is the connecting thread that communicates with your user and enhances 
+                        the user experience. We create these hooks through textual, animated and video content.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3 class="service-title">Development</h3>
+                    <p class="service-description">
+                        Our development expertise help bring design as created to life. helping you be on the 
+                        apt tech stacks and frameworks for products to scale.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards-section">
+        <div class="container">
+            <h2 class="section-heading">AWARDS and RECOGNITIONS</h2>
+            <div class="awards-grid">
+                <div class="award-logo"></div>
+                <div class="award-logo"></div>
+                <div class="award-logo"></div>
+                <div class="award-logo"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-heading">What our clients ARE SAYING...</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Onething team did a great job with our app UI/UX, looking forward to working with them in the future"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Aman Gupta</h4>
+                            <p>Co-Founder & CMO, BoAt</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Quality of work was exceptional, the team provided intuitive UX flows, user and competitor understanding and a high quality UI that encapsulates the brand identity of HK. The best part was that the HK team was included in the process and decisions, and was consulted at every milestone."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Manish Goyal</h4>
+                            <p>Head of Product and Analytics, HealthKart</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Onething navigated customer pathways and resonated with the core ethos of Royal Enfield. The team built experiences across touchpoints, united by a design system, ensuring brand consistency across all channels"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Jatin Chhikara</h4>
+                            <p>Head - Digital Marketing, Royal Enfield</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-section">
+        <div class="container">
+            <div class="why-choose-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <h4 class="feature-title">Flexible Engagement</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <h4 class="feature-title">Driven by Result</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <h4 class="feature-title">Omni-channel Approach</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <h4 class="feature-title">Competitive Edge</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <h4 class="feature-title">Faster Go-To Market</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <h4 class="feature-title">Industry-wide Experience</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-heading">Your search For a UI UX DESIGN studio ends here...</h2>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-heading">Any more QUESTIONS?</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What services do UI UX design agencies offer?
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>UI/UX design agencies offer many services under the umbrella of customer experience design like user experience design, user interface design, motion design, service design, design engineering, etc.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Why do I need a UI UX design company for my business?
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A UI UX design company like Onething Design does more than just creating screens; it shapes your business' digital narrative. The company's keen understanding of user behaviors and needs can inform a product strategy that can lead to increased customer engagement and loyalty.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How long does it take to complete a UI UX design project?
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>There is no specific timeline, as different projects have their own unique requirements basis which the duration is evaluated. However it may usually vary from 3 months to 1 year.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How do I choose the right UI UX design agency for my business?
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Choosing the right UI UX design agency is a strategic decision that directly impacts how customers will perceive your product. It takes a systematic approach that involves evaluating the agency's track record, expertise, and culture against business needs and goals.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What is a UI UX design agency?
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A UI UX design agency specialises in enhancing the interaction between users and digital products. They are often hired by companies to make their digital presence more accessible, enjoyable, and efficient for intended users.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <p><strong>Gurugram:</strong><br>
+                        Unit No. 709B, Good Earth Business Bay 1, Sector 58, Gurugram, Haryana - 122101<br>
+                        <strong>Phone:</strong> +91 99581 44733</p>
+                        
+                        <p><strong>Bangalore:</strong><br>
+                        Padmavati Complex, #2, 3rd Floor, Officeno 2280 Feet Road, Koramangala, 8thBlock, Bengaluru, Karnataka - 560095<br>
+                        <strong>Phone:</strong> +91 99581 44733</p>
+                        
+                        <p><strong>USA:</strong><br>
+                        447 Sutter St Ste 405, PMB1100 San Francisco, CA 94108<br>
+                        <strong>Phone:</strong> +91 99581 44733</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#industries">Industries</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#blogs">Blogs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms and Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Dribbble</a>
+                        <a href="#" class="social-link">Behance</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Onething Design. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
